@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cheap Ski Holidays in the French Alps with Good Snow</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 40px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #1a5490;
+            font-size: 32px;
+            margin-bottom: 10px;
+            border-bottom: 3px solid #1a5490;
+            padding-bottom: 10px;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+        
+        h2 {
+            color: #1a5490;
+            font-size: 24px;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            border-left: 4px solid #1a5490;
+            padding-left: 12px;
+        }
+        
+        h3 {
+            color: #2a6db8;
+            font-size: 18px;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+        
+        p {
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+        
+        ul, ol {
+            margin: 15px 0 15px 30px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        th {
+            background-color: #1a5490;
+            color: white;
+            padding: 14px;
+            text-align: left;
+            font-weight: 600;
+        }
+        
+        td {
+            padding: 12px 14px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        
+        tr:hover {
+            background-color: #f0f0f0;
+        }
+        
+        .highlight {
+            background-color: #fff3cd;
+            padding: 15px;
+            border-left: 4px solid #ffc107;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        
+        .summary-box {
+            background-color: #e7f3ff;
+            padding: 20px;
+            border-left: 4px solid #1a5490;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .stat-card {
+            background: linear-gradient(135deg, #1a5490 0%, #2a6db8 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+        
+        .stat-value {
+            font-size: 28px;
+            font-weight: bold;
+        }
+        
+        .stat-label {
+            font-size: 14px;
+            margin-top: 5px;
+            opacity: 0.9;
+        }
+        
+        .resort-card {
+            border: 2px solid #1a5490;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 15px 0;
+            background-color: #f8f9fa;
+        }
+        
+        .resort-title {
+            color: #1a5490;
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .price {
+            color: #28a745;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        
+        .stars {
+            color: #ffc107;
+            font-size: 16px;
+            margin-left: 10px;
+        }
+        
+        .feature-list {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            padding: 15px;
+            margin: 10px 0;
+        }
+        
+        .feature-list li {
+            list-style-type: none;
+            padding-left: 25px;
+            position: relative;
+        }
+        
+        .feature-list li:before {
+            content: "✓";
+            color: #28a745;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        
+        .tip {
+            background-color: #e8f5e9;
+            border-left: 4px solid #4caf50;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        
+        .warning {
+            background-color: #ffe8e8;
+            border-left: 4px solid #d32f2f;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        
+        .toc {
+            background-color: #f8f9fa;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        .toc h3 {
+            margin-top: 0;
+        }
+        
+        .toc ol {
+            column-count: 2;
+        }
+        
+        a {
+            color: #1a5490;
+            text-decoration: none;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+        
+        .section-break {
+            height: 2px;
+            background: linear-gradient(to right, #1a5490, #1a5490);
+            margin: 40px 0;
+        }
+        
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #ddd;
+            color: #666;
+            font-size: 12px;
+        }
+        
+        @media print {
+            body {
+                background-color: white;
+            }
+            .container {
+                box-shadow: none;
+                max-width: 100%;
+            }
+            a {
+                color: #1a5490;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Cheap Ski Holidays in the French Alps with Good Snow</h1>
+        <p class="subtitle">Comprehensive Research Guide • March 25, 2026</p>
+        
+        <div class="summary-box">
+            <h3>Quick Summary for Students</h3>
+            <p><strong>As a Lancaster University student, you can ski the French Alps for £500–650 total</strong> (flights + accommodation + passes + meals) by:</p>
+            <ol>
+                <li>Getting an ISIC card (£15 for 5% UCPA discount + 50% equipment savings)</li>
+                <li>Booking UCPA 7-night all-inclusive package (Jan/early March cheapest)</li>
+                <li>Choosing Les 2 Alpes or Val Thorens</li>
+                <li>Going with friends for shared logistics</li>
+            </ol>
+        </div>
+        
+        <div class="toc">
+            <h3>Contents</h3>
+            <ol>
+                <li>Best Times for Snow & Value</li>
+                <li>Top 9 Budget Resorts</li>
+                <li>Student Discounts & ISIC Card</li>
+                <li>Resort-Specific Student Rates</li>
+                <li>UCPA All-Inclusive Packages</li>
+                <li>Youth Hostels</li>
+                <li>Budget Operator Packages</li>
+                <li>Real-World Cost Breakdowns</li>
+                <li>Money-Maximizing Strategy</li>
+            </ol>
+        </div>
+        
+        <!-- SECTION 1: TIMING -->
+        <div class="section-break"></div>
+        <h2>1. Best Times for Snow & Value</h2>
+        
+        <h3>Peak Snow + Good Deals: January & Early March</h3>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-value">January</div>
+                <div class="stat-label">Excellent snow, fewer crowds, better prices</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">Mar 1-14</div>
+                <div class="stat-label">Great snow, longer days, cheapest season</div>
+            </div>
+        </div>
+        
+        <h3>When to Avoid (Price Spikes)</h3>
+        <div class="warning">
+            <strong>Dec 20 – Jan 2 (Christmas/New Year):</strong> Hugely expensive, crowded<br>
+            <strong>Feb 15-22 (School holidays):</strong> 50% price hike<br>
+            <strong>Weekends in Feb:</strong> Peak season, highest prices
+        </div>
+        
+        <p><strong>Average Snowfall:</strong> 5–8 meters per season (November–April) in the northern Alps. High-altitude resorts stay snow-sure through April.</p>
+        
+        <!-- SECTION 2: TOP RESORTS -->
+        <div class="section-break"></div>
+        <h2>2. Top Budget Resorts</h2>
+        
+        <div class="resort-card">
+            <div class="resort-title">
+                #1 Les Deux Alpes 
+                <span class="price">£1,875/week</span>
+                <span class="stars">★★★★★</span>
+            </div>
+            <p><strong>220km of slopes | Up to 3,600m | Europe's largest skiable glacier</strong></p>
+            <ul class="feature-list">
+                <li><strong>Guaranteed snow all season</strong> due to glacier</li>
+                <li>Recently upgraded gondolas (Jandri 3S, Super Venosc)</li>
+                <li>Lively après-ski (Pano, Umbrella, Smithy's Tavern)</li>
+                <li>Popular with younger crowd, very social</li>
+                <li>2 hours from Grenoble Airport</li>
+            </ul>
+            <div class="tip"><strong>Student Rate:</strong> 20-30% off with valid student card</div>
+        </div>
+        
+        <div class="resort-card">
+            <div class="resort-title">
+                #2 Vaujany
+                <span class="price">£1,914/week</span>
+                <span class="stars">★★★★★</span>
+            </div>
+            <p><strong>250km of slopes | Alpe d'Huez Grande Domaine | Cost per km: £7.66 (BEST VALUE)</strong></p>
+            <ul class="feature-list">
+                <li>"Backdoor" to massive ski area at fraction of cost</li>
+                <li>Authentic Alpine village feel</li>
+                <li>Modern lift infrastructure</li>
+                <li>Quiet, picturesque setting</li>
+                <li>Great for families & intermediate skiers</li>
+            </ul>
+        </div>
+        
+        <div class="resort-card">
+            <div class="resort-title">
+                #3 Brides-les-Bains
+                <span class="price">£2,006/week</span>
+                <span class="stars">★★★★★</span>
+            </div>
+            <p><strong>Access to 600km | Three Valleys (world's largest ski area) | Cost per km: £3.34 (ABSOLUTE BEST)</strong></p>
+            <ul class="feature-list">
+                <li><strong>Nearly £1,000 cheaper than Méribel, Val Thorens, or Courchevel</strong></li>
+                <li>25-minute gondola to Val Méribel</li>
+                <li>Skiing the same slopes as people paying £2,900+/week!</li>
+                <li>Hidden gem, relatively unknown</li>
+            </ul>
+            <div class="highlight"><strong>Pro Tip:</strong> This is the ultimate value play. Same slopes as expensive resorts for 30% less.</div>
+        </div>
+        
+        <div class="resort-card">
+            <div class="resort-title">
+                #4 Les Arcs
+                <span class="price">£2,042/week</span>
+                <span class="stars">★★★★</span>
+            </div>
+            <p><strong>435km of slopes | Paradiski | 1,250m–3,250m altitude range</strong></p>
+            <ul class="feature-list">
+                <li>6 different altitude villages</li>
+                <li>Snow-sure at multiple altitude levels</li>
+                <li>Versatile terrain (all abilities)</li>
+                <li><strong>Budget hack:</strong> Stay in Bourg-St-Maurice town for even cheaper (5 mins by funicular)</li>
+            </ul>
+        </div>
+        
+        <div class="resort-card">
+            <div class="resort-title">
+                #5 Chamrousse
+                <span class="price">Variable (€19 for student 1-day!)</span>
+                <span class="stars">★★★★</span>
+            </div>
+            <p><strong>310km of slopes | 45 mins from Grenoble | BEST STUDENT DISCOUNTS</strong></p>
+            <ul class="feature-list">
+                <li><strong>46% student discount on 1-day passes (€19 vs €35)</strong></li>
+                <li>52% off half-day passes (€15 vs €31)</li>
+                <li>Perfect for day trips or short breaks</li>
+                <li>Only 45 mins from Grenoble (cheapest accommodation base)</li>
+            </ul>
+            <div class="tip"><strong>Best for:</strong> Budget day trips or weekends. Book online night before for best rates.</div>
+        </div>
+        
+        <div class="resort-card">
+            <div class="resort-title">
+                #6 Alpe d'Huez
+                <span class="price">£2,144/week</span>
+                <span class="stars">★★★★</span>
+            </div>
+            <p><strong>250km of slopes | Age 13-25 student rates | Home to Sarenne (Europe's longest black run)</strong></p>
+            <ul class="feature-list">
+                <li>2-day student pass: €120 (~€60/day)</li>
+                <li>4-day student pass: €240 (~€60/day)</li>
+                <li>25-30% discount vs adult rates</li>
+                <li>16km Sarenne—longest black run in Europe</li>
+            </ul>
+        </div>
+        
+        <!-- SECTION 3: STUDENT DISCOUNTS -->
+        <div class="section-break"></div>
+        <h2>3. Student Discounts & ISIC Card</h2>
+        
+        <h3>Get an ISIC Card</h3>
+        <p><strong>Cost:</strong> ~£15/year (worth it immediately)</p>
+        <p><strong>Where to Buy:</strong> ISIC.org or via Lancaster University (often FREE for full-time students)</p>
+        
+        <table>
+            <tr>
+                <th>ISIC Benefit</th>
+                <th>Savings</th>
+                <th>Example</th>
+            </tr>
+            <tr>
+                <td>Passe Montagne (150+ resorts)</td>
+                <td>10-20% off</td>
+                <td>Alpe d'Huez, Les 2 Alpes, Flaine</td>
+            </tr>
+            <tr>
+                <td><strong>Equipment rental</strong></td>
+                <td><strong>50% off!</strong></td>
+                <td>£40–50 save per week</td>
+            </tr>
+            <tr>
+                <td>Accommodation</td>
+                <td>10-20% off</td>
+                <td>Partner hostels & apartments</td>
+            </tr>
+            <tr>
+                <td><strong>UCPA trips</strong></td>
+                <td><strong>5% extra discount</strong></td>
+                <td>£20–30 save on packages</td>
+            </tr>
+            <tr>
+                <td>Food & transport</td>
+                <td>Various</td>
+                <td>Partner restaurants, buses</td>
+            </tr>
+        </table>
+        
+        <!-- SECTION 4: RESORT-SPECIFIC RATES -->
+        <div class="section-break"></div>
+        <h2>4. Resort-Specific Student Ski Pass Discounts</h2>
+        
+        <h3>Les 2 Alpes (Ages 19-25 with student card)</h3>
+        <table>
+            <tr>
+                <th>Pass Type</th>
+                <th>Student Price</th>
+                <th>Adult Price</th>
+                <th>Savings</th>
+            </tr>
+            <tr>
+                <td>6-day pass</td>
+                <td>€250–280</td>
+                <td>€350+</td>
+                <td><strong>20-30% off</strong></td>
+            </tr>
+            <tr>
+                <td>La Grave freeride</td>
+                <td>-25%</td>
+                <td>Full price</td>
+                <td><strong>25% discount</strong></td>
+            </tr>
+        </table>
+        
+        <h3>Chamrousse (Post-baccalaureate students — includes you!)</h3>
+        <table>
+            <tr>
+                <th>Pass Type</th>
+                <th>Student Price</th>
+                <th>Regular Price</th>
+                <th>Savings</th>
+            </tr>
+            <tr>
+                <td>1-day (weekday)</td>
+                <td><strong>€19</strong></td>
+                <td>€35</td>
+                <td><strong>46% off!</strong></td>
+            </tr>
+            <tr>
+                <td>1-day (weekend)</td>
+                <td>€25</td>
+                <td>€35</td>
+                <td><strong>29% off</strong></td>
+            </tr>
+            <tr>
+                <td>Half-day</td>
+                <td><strong>€15</strong></td>
+                <td>€31</td>
+                <td><strong>52% off!</strong></td>
+            </tr>
+        </table>
+        
+        <div class="tip"><strong>Pro Tip:</strong> Chamrousse requires online booking night before for best rates. Weekdays outside school holidays offer maximum discounts.</div>
+        
+        <!-- SECTION 5: UCPA -->
+        <div class="section-break"></div>
+        <h2>5. UCPA All-Inclusive Packages — BEST VALUE</h2>
+        
+        <h3>What's Included in Every Package</h3>
+        <ul class="feature-list">
+            <li>Hostel-style accommodation</li>
+            <li>Full board (breakfast, lunch, dinner—buffet style)</li>
+            <li>Ski pass for entire stay</li>
+            <li>Equipment rental</li>
+            <li>Instruction/guiding (optional, included)</li>
+            <li>Social atmosphere (meet other travelers)</li>
+        </ul>
+        
+        <h3>UCPA Locations in French Alps</h3>
+        <ul>
+            <li><strong>Val Thorens</strong> — ski-in/ski-out, Three Valleys access</li>
+            <li><strong>Les 2 Alpes</strong> — glacier, 220km slopes</li>
+            <li>Other sites throughout the Alps</li>
+        </ul>
+        
+        <h3>Price Range</h3>
+        <p><strong>7-night package: £400–600 all-in</strong> (varies by season)</p>
+        <p>Includes: beds, 3 meals daily, lifts, equipment, lessons if wanted, no hidden costs</p>
+        
+        <h3>Student Benefits</h3>
+        <ul class="feature-list">
+            <li>Ages 18-25: Full access</li>
+            <li>ISIC cardholders: 5% extra discount</li>
+            <li>Designed for solo travelers (very social)</li>
+            <li>All logistics handled (less stress)</li>
+        </ul>
+        
+        <div class="highlight"><strong>Early Bird Booking:</strong> Book 2+ months ahead for 10-20% discount on UCPA packages.</div>
+        
+        <p><strong>Book at:</strong> <a href="https://ucpa.co.uk">ucpa.co.uk</a></p>
+        
+        <!-- SECTION 6: HOSTELS -->
+        <div class="section-break"></div>
+        <h2>6. Youth Hostels: Dorm Rooms from €15/Night</h2>
+        
+        <h3>Les 2 Alpes — The People Hostel</h3>
+        <p><strong>€15–18/night</strong> in shared dorms</p>
+        <ul class="feature-list">
+            <li>Girls-only rooms available</li>
+            <li>Ski-in/ski-out position</li>
+            <li>Restaurant & bar on-site</li>
+            <li>Ski rental at hostel</li>
+            <li>Very social atmosphere</li>
+        </ul>
+        
+        <h3>Other Affordable Hostels</h3>
+        <table>
+            <tr>
+                <th>Hostel</th>
+                <th>Location</th>
+                <th>Rate</th>
+                <th>Notes</th>
+            </tr>
+            <tr>
+                <td>Auberge de Jeunesse HI</td>
+                <td>Serre Chevalier</td>
+                <td>Budget</td>
+                <td>Mountain views, at foot of slopes</td>
+            </tr>
+            <tr>
+                <td>Auberge de Jeunesse HI</td>
+                <td>Chamonix</td>
+                <td>€20–40</td>
+                <td>Multiple options, breakfast available</td>
+            </tr>
+            <tr>
+                <td>HI Network</td>
+                <td>La Clusaz, Châtel, Les Menuires</td>
+                <td>€18–35</td>
+                <td>Throughout Alps, check hifrance.org</td>
+            </tr>
+        </table>
+        
+        <p><strong>Booking Platforms:</strong> Hostelworld.com, Booking.com (filter "hostels")</p>
+        
+        <!-- SECTION 7: BUDGET OPERATORS -->
+        <div class="section-break"></div>
+        <h2>7. Budget Operator Packages</h2>
+        
+        <h3>Hucksters Ski Lodges</h3>
+        <p><strong>From £299/week</strong> (half-board catered chalets)</p>
+        <p><strong>Locations:</strong> Vallandry (Les Arcs), Serre Chevalier</p>
+        
+        <p><strong>Includes:</strong></p>
+        <ul>
+            <li>Accommodation</li>
+            <li>Breakfast & dinner (home-cooked)</li>
+            <li>Airport transfer</li>
+            <li>Ski hire discounts</li>
+            <li>Lift pass packages</li>
+        </ul>
+        
+        <p><strong>Best for:</strong> Groups of friends (large group discounts available), families</p>
+        <p><strong>Book:</strong> <a href="https://hucksterslodge.com">hucksterslodge.com</a></p>
+        
+        <!-- SECTION 8: COST BREAKDOWNS -->
+        <div class="section-break"></div>
+        <h2>8. Real-World Cost Breakdowns (Student Budget)</h2>
+        
+        <h3>Option A: Budget Hostel + Ski Pass (Les 2 Alpes)</h3>
+        <table>
+            <tr>
+                <th>Item</th>
+                <th>Cost</th>
+                <th>Notes</th>
+            </tr>
+            <tr>
+                <td>Flight (UK)</td>
+                <td>£80–120</td>
+                <td>Off-peak, mid-week</td>
+            </tr>
+            <tr>
+                <td>Hostel (7 nights @ €16)</td>
+                <td>£112</td>
+                <td>Dorm room, shared</td>
+            </tr>
+            <tr>
+                <td>Ski pass (6 days student)</td>
+                <td>£140–160</td>
+                <td>20-30% discount</td>
+            </tr>
+            <tr>
+                <td>Meals (self-cater lunch)</td>
+                <td>£80–100</td>
+                <td>Hostel kitchens available</td>
+            </tr>
+            <tr>
+                <td>Equipment rental (ISIC 50% off)</td>
+                <td>£40–50</td>
+                <td>ISIC card discount</td>
+            </tr>
+            <tr>
+                <td>Transfer/transport</td>
+                <td>£40</td>
+                <td>Shuttle bus</td>
+            </tr>
+            <tr style="background-color: #e7f3ff; font-weight: bold;">
+                <td><strong>TOTAL</strong></td>
+                <td><strong>£492–570</strong></td>
+                <td><strong>Per person, 7 nights</strong></td>
+            </tr>
+        </table>
+        
+        <h3>Option B: UCPA All-Inclusive (Les 2 Alpes or Val Thorens)</h3>
+        <table>
+            <tr>
+                <th>Item</th>
+                <th>Cost</th>
+                <th>Notes</th>
+            </tr>
+            <tr>
+                <td>UCPA package (7 nights)</td>
+                <td>£420–550</td>
+                <td><strong>Everything included</strong></td>
+            </tr>
+            <tr>
+                <td>ISIC discount (5% off)</td>
+                <td>-£21–28</td>
+                <td>If you have ISIC card</td>
+            </tr>
+            <tr>
+                <td>Flight</td>
+                <td>£80–120</td>
+                <td>Same as Option A</td>
+            </tr>
+            <tr style="background-color: #e7f3ff; font-weight: bold;">
+                <td><strong>TOTAL</strong></td>
+                <td><strong>£480–640</strong></td>
+                <td><strong>All meals, passes, equipment included</strong></td>
+            </tr>
+        </table>
+        
+        <div class="tip"><strong>UCPA Advantage:</strong> No hidden costs, simpler, all-inclusive from the start. You know exactly what you're paying.</div>
+        
+        <h3>Option C: Hucksters Catered Chalet (Group)</h3>
+        <table>
+            <tr>
+                <th>Item</th>
+                <th>Cost</th>
+                <th>Notes</th>
+            </tr>
+            <tr>
+                <td>Hucksters package (7 nights)</td>
+                <td>£299/person</td>
+                <td>Vallandry or Serre Chevalier</td>
+            </tr>
+            <tr>
+                <td>Flight</td>
+                <td>£80–120</td>
+                <td>Off-peak</td>
+            </tr>
+            <tr>
+                <td>Equipment rental (ISIC)</td>
+                <td>£40–50</td>
+                <td>Discounted hire</td>
+            </tr>
+            <tr>
+                <td>Après-ski/extras</td>
+                <td>£50–100</td>
+                <td>Meals out, drinks, activities</td>
+            </tr>
+            <tr style="background-color: #e7f3ff; font-weight: bold;">
+                <td><strong>TOTAL</strong></td>
+                <td><strong>£470–570</strong></td>
+                <td><strong>All accommodation + meals included</strong></td>
+            </tr>
+        </table>
+        
+        <p><strong>Best for:</strong> Groups of 4+ (discounts kick in)</p>
+        
+        <!-- SECTION 9: FINAL STRATEGY -->
+        <div class="section-break"></div>
+        <h2>9. Money-Maximizing Strategy for You</h2>
+        
+        <h3>Recommended: UCPA or Hucksters, January-Early March</h3>
+        
+        <div class="summary-box">
+            <h4>Step-by-Step Plan</h4>
+            <ol>
+                <li><strong>Get ISIC card</strong> (£15, instant 5% UCPA discount + equipment savings)</li>
+                <li><strong>Book UCPA 7-night package</strong> (January or early March = cheapest rate)</li>
+                <li><strong>Choose location:</strong> Les 2 Alpes or Val Thorens</li>
+                <li><strong>Go with 2-3 friends if possible</strong> (more fun, shared logistics)</li>
+                <li><strong>Estimated total: £500–600 all-in, everything included</strong></li>
+            </ol>
+        </div>
+        
+        <h3>Why This Strategy Works</h3>
+        <ul class="feature-list">
+            <li>No hidden costs—meals, passes, equipment all locked in</li>
+            <li>Social experience—meet other students</li>
+            <li>Instruction available if you want lessons</li>
+            <li>Cheaper than building it yourself</li>
+            <li>Peace of mind—staff handle everything</li>
+            <li>Can't overspend—budget set before you go</li>
+        </ul>
+        
+        <!-- SECTION 10: PRO TIPS -->
+        <div class="section-break"></div>
+        <h2>Pro Tips for Maximum Savings</h2>
+        
+        <ol>
+            <li><strong>Book UCPA 2+ months ahead</strong> — early bird rates 10-20% cheaper</li>
+            <li><strong>Travel mid-week (Tue–Thu)</strong> — cheaper than weekends</li>
+            <li><strong>Go January 6–31</strong> — after New Year madness, before Feb half-term</li>
+            <li><strong>Use student card for EVERYTHING</strong> — rentals, restaurants, transport</li>
+            <li><strong>Combine with friends</strong> — Hucksters gives group discounts (3+ people)</li>
+            <li><strong>Download ISIC app</strong> — digital card works at many places</li>
+            <li><strong>Avoid February 15–22</strong> — French school holidays = 50% price hike</li>
+            <li><strong>Book online in advance</strong> — Chamrousse & other resorts require this</li>
+            <li><strong>Bring snacks</strong> — lunch on slopes is expensive (£15–20)</li>
+            <li><strong>Consider Grenoble base</strong> — cheaper accommodation, day-trip to Chamrousse</li>
+        </ol>
+        
+        <!-- QUICK LINKS -->
+        <div class="section-break"></div>
+        <h2>Quick Booking Links</h2>
+        
+        <h3>All-Inclusive Packages</h3>
+        <ul>
+            <li><strong>UCPA:</strong> <a href="https://ucpa.co.uk">ucpa.co.uk</a> (7-day packages)</li>
+            <li><strong>Hucksters:</strong> <a href="https://hucksterslodge.com">hucksterslodge.com</a> (catered chalets)</li>
+        </ul>
+        
+        <h3>Youth Hostels</h3>
+        <ul>
+            <li><strong>Hostelworld:</strong> <a href="https://hostelworld.com">hostelworld.com</a> (filter French Alps)</li>
+            <li><strong>Booking.com:</strong> <a href="https://booking.com">booking.com</a> (filter "hostels")</li>
+            <li><strong>HI France:</strong> <a href="https://hifrance.org">hifrance.org</a> (official network)</li>
+        </ul>
+        
+        <h3>Individual Ski Passes</h3>
+        <ul>
+            <li><strong>Chamrousse:</strong> <a href="https://en.chamrousse.com">en.chamrousse.com</a></li>
+            <li><strong>Les 2 Alpes:</strong> <a href="https://see2alpes.com">see2alpes.com</a></li>
+            <li><strong>Alpe d'Huez:</strong> <a href="https://alpedhuez.com">alpedhuez.com</a></li>
+            <li><strong>Les Arcs:</strong> <a href="https://lesarcs.com">lesarcs.com</a></li>
+            <li><strong>Serre Chevalier:</strong> <a href="https://serre-chevalier.com">serre-chevalier.com</a></li>
+        </ul>
+        
+        <h3>Student Discounts</h3>
+        <ul>
+            <li><strong>ISIC:</strong> <a href="https://isic.org">isic.org</a> (or check Lancaster University)</li>
+        </ul>
+        
+        <!-- FINAL SUMMARY TABLE -->
+        <div class="section-break"></div>
+        <h2>Summary: Top 5 Resorts at a Glance</h2>
+        
+        <table>
+            <tr>
+                <th>Resort</th>
+                <th>Cost/Week</th>
+                <th>Km Slopes</th>
+                <th>Snow Rating</th>
+                <th>Best For</th>
+                <th>Student Rate</th>
+            </tr>
+            <tr>
+                <td><strong>Les Deux Alpes</strong></td>
+                <td>£1,875</td>
+                <td>220</td>
+                <td>★★★★★</td>
+                <td>Reliability + glacier</td>
+                <td>20-30% off</td>
+            </tr>
+            <tr>
+                <td><strong>Vaujany</strong></td>
+                <td>£1,914</td>
+                <td>250</td>
+                <td>★★★★★</td>
+                <td>Value + quiet</td>
+                <td>Via ISIC</td>
+            </tr>
+            <tr>
+                <td><strong>Brides-les-Bains</strong></td>
+                <td>£2,006</td>
+                <td>600</td>
+                <td>★★★★★</td>
+                <td>3 Valleys access</td>
+                <td>Via ISIC</td>
+            </tr>
+            <tr>
+                <td><strong>Chamrousse</strong></td>
+                <td>Variable</td>
+                <td>310</td>
+                <td>★★★★</td>
+                <td>Day trips</td>
+                <td><strong>46% off!</strong></td>
+            </tr>
+            <tr>
+                <td><strong>Alpe d'Huez</strong></td>
+                <td>£2,144</td>
+                <td>250</td>
+                <td>★★★★★</td>
+                <td>Central, long runs</td>
+                <td>25-30% off</td>
+            </tr>
+        </table>
+        
+        <!-- CONCLUSION -->
+        <div class="summary-box">
+            <h3>Final Thoughts</h3>
+            <p>As a Lancaster University student (age 19), you're in the <strong>perfect position</strong> to get significant discounts. The combination of:</p>
+            <ul>
+                <li>ISIC card (5% UCPA discount + equipment savings)</li>
+                <li>Resort-specific student rates (20-50% off ski passes)</li>
+                <li>UCPA all-inclusive packages (no hidden costs)</li>
+                <li>Youth hostels (€15/night options)</li>
+            </ul>
+            <p>...means you can <strong>ski the French Alps for £500–650 total</strong> (flights + accommodation + passes + meals). That's <strong>roughly half the non-student price</strong>.</p>
+            <p><strong>Best move:</strong> Book UCPA now for January 2027 (book 2+ months early for best price), grab an ISIC card, and enjoy!</p>
+        </div>
+        
+        <div class="footer">
+            <p><strong>Research compiled:</strong> March 25, 2026</p>
+            <p><strong>Note:</strong> Prices and availability subject to change. Check resort websites directly for current rates.</p>
+            <p><strong>GitHub repo:</strong> <a href="https://github.com/bensocclawd/ski-research">github.com/bensocclawd/ski-research</a></p>
+        </div>
+    </div>
+</body>
+</html>
